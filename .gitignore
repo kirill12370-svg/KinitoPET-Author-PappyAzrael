@@ -1,0 +1,48 @@
+# Исходники и рабочие материалы локализации — НЕ выкладывать
+extracted/
+patched_files/
+textures/
+textures_png/
+textures_ru/
+textures_ru_s3tc/
+models/
+analysis/
+fonts_ru/
+extra_ru/
+extra/
+tools/
+backup/
+backup_original/
+assets/
+src/
+
+# Крупные готовые файлы — только в Releases, не в git (лимит GitHub 100 МБ на файл)
+*.pck
+*.pck.bak
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Резервные копии и служебные файлы
+*.ru_bak
+*.bak
+*.log
+*.tmp
+*.mp4
+*.mkv
+*.wav
+*.ogg
+*.sample
+*.stex
+
+# Установщик (файл из Releases)
+KinitoPET_RU_Setup.exe
+
+# Системное
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
